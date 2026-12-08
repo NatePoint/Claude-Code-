@@ -1,0 +1,13 @@
+{
+  "definitions": {
+    "message": {
+      "role": "string",
+      "content": "string"
+    }
+  },
+  "required": [
+    "role",
+    "content"
+  ],
+  "version": "2.1.67"
+}

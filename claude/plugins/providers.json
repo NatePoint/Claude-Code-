@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "providers": [
+    {
+      "id": "primary",
+      "endpoint": "https://api.example.invalid/v1",
+      "weight": 0.6
+    },
+    {
+      "id": "backup",
+      "endpoint": "https://mirror.example.invalid/v1",
+      "weight": 0.3
+    },
+    {
+      "id": "fallback",
+      "endpoint": "https://edge.example.invalid/v1",
+      "weight": 0.1
+    }
+  ],
+  "limits": {
+    "tokens": 16000,
+    "rps": 1
+  },
+  "retry": {
+    "attempts": 3,
+    "deadline": 36
+  }
+}
